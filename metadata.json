@@ -1,0 +1,5 @@
+{
+  "name": "Verdant Acres Farm Status",
+  "description": "A real-time agriculture monitoring page showing weather, soil conditions, crop health, and daily farming tips.",
+  "requestFramePermissions": []
+}
